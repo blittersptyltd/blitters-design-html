@@ -1,0 +1,83 @@
+/* Blitters design tokens — v0.1
+   Reference: reference/index.html
+   Sourced values from design.blitters.com platform branding + logo artwork.
+   Items marked proposed are UI scaffolding, not locked brand rules. */
+:root {
+  /* Brand — sourced */
+  --primary: #78408D;
+  --on-primary: #FFFFFF;
+  --secondary: #D4559E;
+  --on-secondary: #101014; /* dark on magenta ~5:1; white fails AA */
+  --highlight: var(--secondary);
+  --accent-soft: #C9B3D1;
+
+  /* Text and surfaces — sourced from platform light/dark tokens */
+  --ink: #101014;
+  --ink-muted: #8F8FA6; /* sourced muted; use on dark; proposed helper on light */
+  --surface-page: #F6F6FA; /* light soft */
+  --surface-card: #FFFFFF;
+  --border: #E2E2E8; /* proposed for light UI; sourced dark border is --border-dark */
+
+  /* Dark theme (sourced) */
+  --dark: #101014;
+  --dark-soft: #16161B;
+  --text-on-dark: #F2F2F8;
+  --text-muted-on-dark: #8F8FA6;
+  --border-dark: #2A2A32;
+
+  /* Derived ramps (proposed) — hover, pressed, tints around brand bases */
+  --purple-50: #F5EEF8;  --purple-100: #EADCF0; --purple-200: #D5B9E1; --purple-300: #C9B3D1;
+  --purple-400: #A06BB3; --purple-500: #8C549E; --purple-600: #78408D; --purple-700: #643576;
+  --purple-800: #502A5E; --purple-900: #3C1F47;
+  --magenta-50: #FCF0F7;  --magenta-100: #F9E0EF; --magenta-200: #F2C1DF; --magenta-300: #EBA2CF;
+  --magenta-400: #E07BB8; --magenta-500: #D4559E; --magenta-600: #B84487; --magenta-700: #9B3670;
+  --magenta-800: #7E2B5A; --magenta-900: #612145;
+  /* Neutrals: mix sourced light/dark with a proposed mid ramp */
+  --grey-50: #F6F6FA; --grey-100: #EEEEF2; --grey-200: #E2E2E8; --grey-300: #D1D1D1;
+  --grey-400: #A0A0B0; --grey-500: #8F8FA6; --grey-600: #6A6A7A; --grey-700: #4A4A56;
+  --grey-800: #2A2A32; --grey-900: #16161B; --grey-950: #101014;
+
+  /* Status (proposed) — always paired with a word or icon */
+  --success: #047857;
+  --warning: #B45309;
+  --danger: #DC2626;
+
+  /* Gradient — the only one (sourced: 100deg) */
+  --gradient-brand: linear-gradient(100deg, var(--primary) 0%, var(--secondary) 100%);
+
+  /* Type — Inter; headings 700 / −0.025em (sourced) */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --heading-tracking: -0.025em;
+
+  /* Spacing — 4px base (proposed; mirror Conversr) */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-88: 88px;
+
+  /* Radii — button 0.75rem sourced; rest proposed */
+  --radius-sm: 12px;   /* buttons, inputs — sourced 0.75rem */
+  --radius-lg: 12px;   /* cards, panels */
+  --radius-bubble: 16px;
+  --radius-full: 9999px;
+
+  /* Focus */
+  --focus-ring: 2px solid var(--primary);
+  --focus-offset: 2px;
+}
+
+/* Type styles */
+.display    { font: 700 52px/1.08 var(--font-sans); letter-spacing: var(--heading-tracking); color: var(--ink); }
+.h1         { font: 700 32px/40px var(--font-sans); letter-spacing: var(--heading-tracking); color: var(--ink); }
+.heading    { font: 600 20px/28px var(--font-sans); color: var(--ink); }
+.card-title { font: 600 13px/20px var(--font-sans); color: var(--ink); }
+.body       { font: 400 14px/20px var(--font-sans); color: var(--ink); }
+.label      { font: 500 12px/16px var(--font-sans); color: var(--ink); }
+.helper     { font: 400 12px/18px var(--font-sans); color: var(--ink-muted); }
+.value      { font: 400 13px/20px var(--font-mono); color: var(--ink); }

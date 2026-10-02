@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blitters design system</title>
+<link rel="icon" href="reference/assets/mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#78408D;--purple-700:#643576;--magenta:#D4559E;--ink:#101014;--grey-50:#F6F6FA;--grey-200:#E2E2E8;--grey-500:#8F8FA6;--grey-700:#4A4A56;--brand:linear-gradient(100deg,#78408D 0%,#D4559E 100%);--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--grey-700);background:var(--grey-50);line-height:1.6}
+a{color:var(--purple);text-decoration:none}
+a:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.wrap{width:min(1120px,calc(100% - 32px));margin:0 auto}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.stop{color:var(--magenta)}
+.hub{padding:80px 0 120px;min-height:100vh;position:relative}
+.hub::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--brand)}
+.hub .wordmark{width:220px;height:auto;display:block;margin-bottom:56px}
+.hub h1{font-size:clamp(40px,6vw,56px);font-weight:700;color:var(--ink);line-height:1.08;letter-spacing:-.025em;max-width:14ch;margin-bottom:16px}
+.hub .intro{font-size:18px;color:var(--grey-500);max-width:44ch;margin-bottom:48px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:720px){.cards{grid-template-columns:1fr}}
+.card{display:block;background:#fff;border:1px solid var(--grey-200);border-radius:12px;padding:32px;transition:border-color .12s,transform .12s}
+.card:hover{border-color:var(--purple);transform:translateY(-2px)}
+.card .tag{color:var(--purple)}
+.card h2{font-size:24px;font-weight:700;color:var(--ink);margin:8px 0;letter-spacing:-.025em}
+.card p{color:var(--grey-700);font-size:15px}
+</style>
+</head>
+<body>
+<main class="hub">
+  <div class="wrap">
+    <img class="wordmark" src="reference/assets/wordmark.svg" alt="Blitters">
+    <h1>Design system<span class="stop">.</span></h1>
+    <p class="intro">Working reference for Blitters. Open a page, take the tokens, keep the magenta for accents.</p>
+    <div class="cards">
+      <a class="card" href="./reference/index.html">
+        <p class="tag eyebrow">v0.1</p>
+        <h2>Full reference</h2>
+        <p>Logo, colour, type, spacing, components and voice. The standalone HTML, in a browser.</p>
+      </a>
+      <a class="card" href="./reference/index.html#brand">
+        <p class="tag eyebrow">Brand marks</p>
+        <h2>Logos</h2>
+        <p>Wordmark, pixel mark, quotes, mascot and Auth lock — as SVG.</p>
+      </a>
+      <a class="card" href="./tokens.css">
+        <p class="tag eyebrow">Code</p>
+        <h2>tokens.css</h2>
+        <p>Every colour, radius and space as a CSS custom property. Drop it in and go.</p>
+      </a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
