@@ -139,13 +139,40 @@
        d="M 238.623,359.185 H 226.7 v -11.923 h 11.923 z"
        style="fill:#d4559e;fill-opacity:1;fill-rule:nonzero;stroke:none"
        id="path433" />
-    <text
-       xml:space="preserve"
-       transform="matrix(1,0,0,-0.86601842,290.3721,281.3721)"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:85.9342px;font-family:Inter;-inkscape-font-specification:'Inter, @opsz=32.0,wght=600';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'opsz' 32, 'wght' 600;writing-mode:lr-tb;fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
-       id="text437"><tspan
-         x="0 53.794807 99.59774 123.31557 179.51654 233.99883 285.55936 339.35416"
-         y="0"
-         id="tspan435">BLITTERS</tspan></text>
+    <g
+       id="wordmark-letters">
+    <path
+       d="M295.575 281.372H320.835C335.311 281.372 342.906 287.477 342.906 296.598C342.906 304.301 337.116 308.771 329.647 309.534V309.607C336.36 311.206 340.514 315.203 340.514 321.453C340.514 329.92 332.92 335.516 319.744 335.516H295.575ZM306.485 289.185V305.065H319.912C327.297 305.065 331.535 301.94 331.535 296.925C331.535 291.947 327.213 289.185 319.66 289.185ZM306.485 312.587V327.703H319.241C325.577 327.703 329.437 324.796 329.437 320.145C329.437 315.53 325.577 312.587 319.241 312.587Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-1-b" />
+    <path
+       d="M349.37 281.372H389.442V289.694H360.447V335.516H349.37Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-2-l" />
+    <path
+       d="M406.25 335.516H395.173V281.372H406.25Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-3-i" />
+    <path
+       d="M415.618 327.195H435.087V281.372H446.207V327.195H465.592V335.516H415.618Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-4-t" />
+    <path
+       d="M471.819 327.195H491.288V281.372H502.408V327.195H521.793V335.516H471.819Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-5-t" />
+    <path
+       d="M529.574 281.372H573.003V289.694H540.651V304.774H570.569V312.95H540.651V327.195H573.003V335.516H529.574Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-6-e" />
+    <path
+       d="M581.135 281.372H592.212V301.067H604.8C604.926 301.067 605.01 301.067 605.094 301.067L616.843 281.372H629.053L616.003 302.812C623.43 305.428 627.878 310.842 627.878 318.219C627.878 328.83 619.276 335.516 605.513 335.516H581.135ZM592.212 308.989V327.376H604.884C612.353 327.376 616.968 323.851 616.968 318.219C616.968 312.55 612.353 308.989 604.968 308.989Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-7-r" />
+    <path
+       d="M657.546 280.5C672.358 280.5 681.631 286.896 681.631 296.998C681.631 304.956 675.798 309.643 662.833 312.151L656.497 313.422C648.357 315.058 645.126 317.093 645.126 320.726C645.126 325.16 650.035 328.248 656.958 328.248C664.259 328.248 669.043 324.796 669.504 319.091H680.036C679.659 329.847 670.973 336.388 657 336.388C643.195 336.388 634.006 329.92 634.006 320.254C634.006 312.659 639.755 307.899 652.259 305.428L658.972 304.12C667.322 302.448 670.595 300.232 670.595 296.416C670.595 291.656 665.434 288.603 657.63 288.603C648.944 288.603 643.741 292.492 643.657 299.032H632.789C632.789 287.441 642.063 280.5 657.546 280.5Z"
+       style="fill:#bcbec0;fill-opacity:1;fill-rule:nonzero;stroke:none"
+       id="letter-8-s" />
+    </g>
   </g>
 </svg>

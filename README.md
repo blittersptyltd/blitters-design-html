@@ -26,3 +26,5 @@ SVGs in `reference/assets/`:
 | `mascot.svg` | Primary brand creature (Blitters-Logo-2026-Purple-icon) |
 | `auth-lock.svg` | Auth product mark (Auth-Logo-2026-Purple-icon-v2) |
 | `platform-mark.svg` | Platform storage mark (variant lock icon) |
+
+The wordmark lettering is Inter SemiBold (display cut), converted to outlines. If you export it again, convert the text to paths first. Live text in an SVG falls back to a serif font on any device without Inter installed.
